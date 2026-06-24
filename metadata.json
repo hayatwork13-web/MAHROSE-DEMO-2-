@@ -1,0 +1,6 @@
+{
+  "name": "MahRose Beauty Parlour",
+  "description": "Ladies Beauty Salon & Bridal Studio in Saddar, Hyderabad, Sindh, Pakistan. Premium bridal makeup, party makeup, hair styling, skin treatments, and beauty services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

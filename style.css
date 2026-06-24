@@ -1,0 +1,323 @@
+/* 
+ * MahRose Beauty Parlour - Premium Stylesheet
+ * Custom CSS for a Ladies Beauty Salon & Bridal Studio
+ * Soft Luxury Pink & Elegant Feminine Aesthetic
+ */
+
+:root {
+  --primary-bg: #090D16;
+  --secondary-bg: #121824;
+  --accent-rose: #EC4899;
+  --rose-gold: #E2C08D;
+  --text-dark: #F8FAFC;
+  --text-muted: #94A3B8;
+  --card-bg: #161F30;
+  --border-rose: #222E40;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes slowGlow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.8; }
+}
+
+/* Utility Animation Classes */
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulseSubtle 3s ease-in-out infinite;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+
+/* Custom Luxury Layout Elements */
+.luxury-gradient-bg {
+  background: linear-gradient(135deg, #090D16 0%, #121824 100%);
+}
+
+.rose-gold-gradient {
+  background: linear-gradient(135deg, var(--accent-rose) 0%, var(--rose-gold) 100%);
+}
+
+.text-rose-gold {
+  background: linear-gradient(135deg, #EC4899 0%, #E2C08D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Elegant Luxury Border with Double Frame Effect */
+.luxury-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-rose);
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 1px solid rgba(236, 72, 153, 0.15);
+  pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+.luxury-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(236, 72, 153, 0.12);
+  border-color: var(--accent-rose);
+}
+
+.luxury-card:hover::after {
+  border-color: rgba(236, 72, 153, 0.4);
+}
+
+/* Interactive Badge */
+.luxury-badge {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-rose);
+  border: 1px solid var(--accent-rose);
+  padding: 4px 12px;
+  border-radius: 9999px;
+  display: inline-block;
+  background-color: rgba(236, 72, 153, 0.1);
+}
+
+/* Custom Double line dividers */
+.luxury-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.luxury-divider::before, .luxury-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-rose), transparent);
+}
+
+.luxury-divider-icon {
+  margin: 0 1rem;
+  color: var(--accent-rose);
+  font-size: 1.25rem;
+}
+
+/* Navigation Custom Styles */
+.nav-scrolled {
+  background-color: rgba(9, 13, 22, 0.85);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--border-rose);
+}
+
+/* Floating soft blur circles for a premium ambient glow */
+.ambient-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(9, 13, 22, 0) 70%);
+  filter: blur(50px);
+  z-index: -1;
+  pointer-events: none;
+  animation: slowGlow 8s ease-in-out infinite alternate;
+}
+
+/* Services tab state and animations */
+.service-tab-btn {
+  transition: all 0.3s ease;
+}
+
+.service-tab-btn.active {
+  background-color: var(--accent-rose);
+  color: white;
+  box-shadow: 0 4px 12px rgba(217, 106, 154, 0.25);
+}
+
+.service-card {
+  display: none;
+}
+
+.service-card.show {
+  display: flex;
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+/* Appointment Tool Steps */
+.step-dot {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.step-dot.active {
+  background-color: var(--accent-rose);
+  color: white;
+  box-shadow: 0 0 0 4px rgba(217, 106, 154, 0.2);
+}
+
+.step-dot.completed {
+  background-color: #10B981;
+  color: white;
+}
+
+/* Smooth custom FAQ details transition styling */
+.faq-header {
+  cursor: pointer;
+  user-select: none;
+}
+
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+}
+
+.faq-item.active .faq-content {
+  max-height: 200px;
+  padding-bottom: 1.5rem;
+}
+
+.faq-item .faq-icon {
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+
+/* Notification banner */
+.toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #161F30;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  border: 1px solid var(--border-rose);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 100;
+  transform: translateY(150%);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.toast-notification.show {
+  transform: translateY(0);
+}
+
+/* Floating WhatsApp Widget */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  background-color: #25D366;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+  z-index: 50;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.1) translateY(-4px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--primary-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-rose);
+}

@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MahRose Beauty Parlour | Ladies Beauty Salon & Bridal Studio Hyderabad</title>
+  <meta name="description" content="Saddar Hyderabad's premier ladies-only beauty salon & bridal studio. Expert bridal makeup, party makeup, keratin treatments, facials, and complete skin care near Cantonment Hospital.">
+  
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primaryBg: '#090D16',
+            secondaryBg: '#121824',
+            accentRose: '#EC4899',
+            roseGold: '#E2C08D',
+            textDark: '#F8FAFC',
+            textMuted: '#94A3B8',
+            cardBg: '#161F30',
+            borderRose: '#222E40',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Custom JS -->
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-primaryBg text-textDark selection:bg-secondaryBg selection:text-accentRose">
+
+  <!-- Floating Ambient Glow Elements (Anti-Image visual decorators) -->
+  <div class="ambient-glow" style="top: 10%; left: -100px;"></div>
+  <div class="ambient-glow" style="top: 40%; right: -150px;"></div>
+  <div class="ambient-glow" style="top: 75%; left: -150px;"></div>
+
+  <!-- Header Navigation -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
+      
+      <!-- Brand Logo / Initials Crest -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-accentRose flex items-center justify-center rose-gold-gradient relative">
+          <span class="font-serif font-bold text-white text-base sm:text-lg tracking-wider">MR</span>
+          <div class="absolute -inset-1 rounded-full border border-dashed border-accentRose/30 group-hover:scale-105 transition-all duration-300"></div>
+        </div>
+        <div>
+          <span class="font-serif font-semibold text-lg sm:text-xl tracking-tight text-rose-gold-gradient block leading-none">MahRose</span>
+          <span class="text-[9px] sm:text-[10px] tracking-widest text-accentRose font-semibold uppercase block mt-1">Ladies Salon & Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden lg:flex items-center gap-8 font-sans text-sm font-medium tracking-wide">
+        <a href="#services" class="text-textDark hover:text-accentRose transition-colors">Salon Menu</a>
+        <a href="#bridal" class="text-textDark hover:text-accentRose transition-colors">Bridal Experience</a>
+        <a href="#packages" class="text-textDark hover:text-accentRose transition-colors">Exclusive Bundles</a>
+        <a href="#reviews" class="text-textDark hover:text-accentRose transition-colors">Reviews</a>
+        <a href="#booking" class="text-textDark hover:text-accentRose transition-colors">Book Appointment</a>
+        <a href="#about" class="text-textDark hover:text-accentRose transition-colors">Our Studio</a>
+      </nav>
+
+      <!-- Desktop Contact CTA -->
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="tel:+92222720286" class="flex items-center gap-2 text-xs font-semibold tracking-wider text-textMuted hover:text-accentRose transition-colors">
+          <i data-lucide="phone-call" class="w-4 h-4 text-accentRose"></i>
+          <span>+92 222 720286</span>
+        </a>
+        <a href="#booking" class="bg-accentRose hover:bg-opacity-90 text-white font-sans text-xs font-bold tracking-wider uppercase px-5 py-3 rounded-full shadow-md hover:shadow-lg transition-all duration-300">
+          Book Online
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 text-textDark focus:outline-none" aria-label="Toggle Navigation Menu">
+        <i id="menu-icon-open" data-lucide="menu" class="w-6 h-6"></i>
+        <i id="menu-icon-close" data-lucide="x" class="w-6 h-6 hidden"></i>
+      </button>
+
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden flex-col bg-primaryBg border-b border-borderRose px-6 py-8 gap-5 animate-fade-in">
+      <a href="#services" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Salon Menu</a>
+      <a href="#bridal" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Bridal Experience</a>
+      <a href="#packages" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Exclusive Bundles</a>
+      <a href="#reviews" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Client Reviews</a>
+      <a href="#booking" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Book Appointment</a>
+      <a href="#about" class="font-serif font-medium text-lg text-textDark hover:text-accentRose transition-colors">Our Studio</a>
+      
+      <div class="h-px bg-borderRose my-2"></div>
+      
+      <div class="flex flex-col gap-4">
+        <a href="tel:+92222720286" class="flex items-center gap-3 font-sans text-sm font-semibold text-textMuted">
+          <i data-lucide="phone" class="w-5 h-5 text-accentRose"></i>
+          <span>+92 222 720286</span>
+        </a>
+        <a href="https://wa.me/92222720286?text=Hello%20MahRose%20Beauty%20Parlour%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="w-full text-center bg-accentRose text-white font-sans text-sm font-bold tracking-wider uppercase py-3.5 rounded-full shadow-md">
+          WhatsApp Instant Booking
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-32 pb-16 sm:pt-40 sm:pb-24 lg:pt-48 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 sm:gap-16 relative">
+    
+    <!-- Hero Left Column: Crafting Timeless Elegance -->
+    <div class="flex-1 text-center lg:text-left space-y-6 sm:space-y-8 animate-fade-in z-10">
+      <div class="inline-flex items-center gap-2 bg-secondaryBg border border-borderRose px-3 py-1.5 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-accentRose animate-pulse"></span>
+        <span class="text-xs font-semibold tracking-wider text-accentRose uppercase">Ladies Only Premium Studio</span>
+      </div>
+      
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-textDark font-medium leading-[1.1] tracking-tight">
+        Crafting Timeless <br class="hidden sm:inline">
+        <span class="italic text-rose-gold-gradient font-normal">Elegance & Bridal Magic</span>
+      </h1>
+      
+      <p class="text-textMuted text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-sans leading-relaxed">
+        Saddar Hyderabad's premier ladies-only beauty sanctuary. Trusted by families for decades to deliver world-class bridal makeup, advanced keratin treatments, and high-performance skin therapy in an atmosphere of refined luxury.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+        <a href="#booking" class="w-full sm:w-auto text-center rose-gold-gradient hover:opacity-95 text-white font-sans text-sm font-bold tracking-wider uppercase px-8 py-4.5 rounded-full shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+          <span>Secure A Booking Slot</span>
+        </a>
+        <a href="https://wa.me/92222720286?text=Hello%20MahRose%20Beauty%20Parlour%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="w-full sm:w-auto text-center border border-accentRose hover:bg-secondaryBg text-accentRose font-sans text-sm font-bold tracking-wider uppercase px-8 py-4.5 rounded-full transition-all duration-300 flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>WhatsApp Quick Inquiry</span>
+        </a>
+      </div>
+
+      <!-- Live Google Rating Badge -->
+      <div class="flex items-center justify-center lg:justify-start gap-4 pt-4 border-t border-borderRose/50 max-w-md mx-auto lg:mx-0">
+        <div class="flex items-center gap-1 text-yellow-400">
+          <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-yellow-400-half"></i>
+          <i data-lucide="star" class="w-5 h-5 text-gray-300"></i>
+        </div>
+        <div>
+          <span class="text-sm font-bold text-textDark">3.5 Stars Google Rating</span>
+          <span id="hero-review-count" class="text-xs text-textMuted block">Based on 182 Trusted Reviews</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Right Column: Typographic Ornamental Frame (No Images Requirement) -->
+    <div class="flex-1 w-full max-w-lg lg:max-w-none relative animate-fade-in delay-200">
+      
+      <!-- Premium Typographical Luxury Card Board -->
+      <div class="luxury-card rounded-3xl p-8 sm:p-10 rose-gold-gradient text-white flex flex-col justify-between shadow-xl min-h-[400px] relative overflow-hidden animate-float">
+        
+        <!-- Elegant Decorative Overlay Line -->
+        <div class="absolute inset-4 border border-white/20 rounded-2xl pointer-events-none"></div>
+        <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-white/5 filter blur-2xl"></div>
+
+        <div class="z-10 space-y-4">
+          <span class="font-sans text-[10px] tracking-widest font-bold uppercase text-white/80">Est. Saddar, Cantonment</span>
+          <h2 class="font-serif text-3xl sm:text-4xl leading-tight font-normal italic">
+            "Your Beauty is Our Passion, Your Safety is Our Promise."
+          </h2>
+        </div>
+
+        <!-- 4 Bento-styled Statistics Cards -->
+        <div class="grid grid-cols-2 gap-4 mt-12 z-10">
+          <div class="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-4 text-center">
+            <span class="font-serif text-2xl sm:text-3xl font-bold block">182+</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-white/80 block mt-1">Client Reviews</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-4 text-center">
+            <span class="font-serif text-2xl sm:text-3xl font-bold block">100%</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-white/80 block mt-1">Ladies Only Space</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-4 text-center">
+            <span class="font-serif text-2xl sm:text-3xl font-bold block">Bridal</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-white/80 block mt-1">Specialists</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-4 text-center">
+            <span class="font-serif text-2xl sm:text-3xl font-bold block">Premium</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-white/80 block mt-1">Product Lines</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Extra Luxury Decorative Element behind Card -->
+      <div class="absolute -inset-2 bg-secondaryBg rounded-[32px] -z-10 border border-borderRose rotate-3"></div>
+    </div>
+
+  </section>
+
+  <!-- Brand Narrative & Core Pillars -->
+  <section id="about" class="py-16 sm:py-24 bg-secondaryBg border-y border-borderRose">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="luxury-badge">The Sanctuary</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium mt-4">Where Modern Luxury Meets Warm Hospitality</h2>
+        <div class="luxury-divider">
+          <div class="luxury-divider-icon"><i data-lucide="flower" class="w-5 h-5"></i></div>
+        </div>
+        <p class="text-textMuted text-sm sm:text-base leading-relaxed">
+          Located in the heart of Saddar (near Cantonment Hospital), Hyderabad, MahRose Beauty Parlour is a serene ladies-only retreat meticulously designed for your absolute privacy, physical comfort, and aesthetic rejuvenation.
+        </p>
+      </div>
+
+      <!-- 3 Core Pillars Grid (Typography & Design Elements-focused) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Pillar 1: Hygiene -->
+        <div class="luxury-card p-8 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderRose flex items-center justify-center text-accentRose mb-6">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-textDark mb-3">Uncompromising Hygiene</h3>
+          <p class="text-textMuted text-sm leading-relaxed">
+            Every salon implement, styling brush, and facial tool undergoes a medical-grade sterilization protocol before each luxury treatment. Your health and comfort are our absolute priorities.
+          </p>
+        </div>
+
+        <!-- Pillar 2: Global Brands -->
+        <div class="luxury-card p-8 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderRose flex items-center justify-center text-accentRose mb-6">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-textDark mb-3">Premium Global Brands</h3>
+          <p class="text-textMuted text-sm leading-relaxed">
+            We exclusively formulate your treatments utilizing authentic international makeup houses and skincare standards, including MAC, Huda Beauty, Dermalogica, and L'Oreal Professional.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Ladies-Only Privacy -->
+        <div class="luxury-card p-8 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderRose flex items-center justify-center text-accentRose mb-6">
+            <i data-lucide="heart" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-textDark mb-3">Secure Ladies Sanctuary</h3>
+          <p class="text-textMuted text-sm leading-relaxed">
+            A fully secluded, secure environment customized exclusively for women, providing complete personal comfort to enjoy relaxing massages, hair spas, and delicate styling treatments.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Bridal Experience Section -->
+  <section id="bridal" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col lg:flex-row items-center gap-12 sm:gap-16">
+      
+      <!-- Left Column: Elegant Bridal Frame Box -->
+      <div class="flex-1 w-full max-w-md relative">
+        <div class="luxury-card rounded-3xl p-8 bg-cardBg border-2 border-accentRose/30 flex flex-col justify-between text-center min-h-[450px]">
+          <div class="space-y-6">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-secondaryBg text-accentRose mb-2">
+              <i data-lucide="crown" class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] tracking-widest font-bold uppercase text-accentRose block">Crowning Jewel Studio</span>
+            <h3 class="font-serif text-3xl font-normal italic text-rose-gold-gradient">The Bridal Standard</h3>
+            <p class="text-textMuted text-xs leading-relaxed max-w-sm mx-auto">
+              "We believe a bride should walk down the aisle feeling like the absolute finest version of herself. Traditional radiance fused with high-definition modern precision."
+            </p>
+          </div>
+          
+          <div class="border-t border-borderRose pt-6 mt-8 space-y-4">
+            <div class="flex items-center justify-between text-left">
+              <div>
+                <h4 class="font-bold text-xs text-textDark uppercase">Custom Bridal Consulting</h4>
+                <p class="text-[11px] text-textMuted">Compulsory complimentary skin tone mapping & makeup trials.</p>
+              </div>
+              <i data-lucide="check-circle" class="w-5 h-5 text-accentRose flex-shrink-0"></i>
+            </div>
+            <div class="flex items-center justify-between text-left">
+              <div>
+                <h4 class="font-bold text-xs text-textDark uppercase">HD Premium Airbrush Ready</h4>
+                <p class="text-[11px] text-textMuted">Formulated to resist high temperature & intense studio flashes.</p>
+              </div>
+              <i data-lucide="check-circle" class="w-5 h-5 text-accentRose flex-shrink-0"></i>
+            </div>
+          </div>
+        </div>
+        <div class="absolute -inset-4 border border-dashed border-accentRose/20 rounded-[36px] -z-10"></div>
+      </div>
+
+      <!-- Right Column: Consultation Features -->
+      <div class="flex-1 space-y-6 sm:space-y-8">
+        <span class="luxury-badge">Bridal Makeup Specialists</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium leading-tight">
+          Your Unforgettable Bridal Portrait Begins Here
+        </h2>
+        <p class="text-textMuted text-sm sm:text-base leading-relaxed">
+          As Saddar's leading bridal studio, we craft custom bridal looks with an artistic dedication to your unique features, wedding theme, and signature outfit color. Whether you desire a classic subcontinental royal red bridal glow, a minimalist high-fashion glow, or a soft romantic pastel look, our experienced artisans deliver breathtaking results.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+          <div class="space-y-2">
+            <span class="text-accentRose font-bold font-serif text-lg block">01 / Skin prep therapy</span>
+            <p class="text-textMuted text-xs">A comprehensive skin hydration regime designed to create the perfect satin canvas for makeup application.</p>
+          </div>
+          <div class="space-y-2">
+            <span class="text-accentRose font-bold font-serif text-lg block">02 / Customized lashes</span>
+            <p class="text-textMuted text-xs">Meticulously layered lightweight silk eyelashes selected to enhance your eye shape naturally.</p>
+          </div>
+          <div class="space-y-2">
+            <span class="text-accentRose font-bold font-serif text-lg block">03 / Jewelry setting</span>
+            <p class="text-textMuted text-xs">Expert placement of dupatta, bridal mathapatti, jhumar, and traditional necklaces for structural security.</p>
+          </div>
+          <div class="space-y-2">
+            <span class="text-accentRose font-bold font-serif text-lg block">04 / Long-wear locks</span>
+            <p class="text-textMuted text-xs">Advanced hair styling using heat-protecting sprays and luxury hold pins designed to last 12+ hours.</p>
+          </div>
+        </div>
+
+        <div class="pt-4 flex flex-col sm:flex-row gap-4">
+          <button onclick="selectService('bridal_makeup')" class="bg-accentRose hover:bg-opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase px-6 py-4 rounded-full shadow-md transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="crown" class="w-4 h-4"></i>
+            <span>Reserve A Bridal Slot</span>
+          </button>
+          <a href="https://wa.me/92222720286?text=Hello%20MahRose%20Beauty%20Parlour%2C%20I%20would%20like%20to%20ask%20about%20your%20Bridal%20Makeup%20Packages." target="_blank" class="border border-borderRose hover:bg-secondaryBg text-textDark font-sans text-xs font-bold tracking-wider uppercase px-6 py-4 rounded-full transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="message-square" class="w-4 h-4 text-accentRose"></i>
+            <span>Consult on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Services Directory & Salon Menu -->
+  <section id="services" class="py-16 sm:py-24 bg-secondaryBg border-y border-borderRose">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="luxury-badge">Treatment Menu</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium mt-4">Professional Beauty Services</h2>
+        <div class="luxury-divider">
+          <div class="luxury-divider-icon"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
+        </div>
+        <p class="text-textMuted text-xs sm:text-sm">
+          Select a luxury treatment category below to explore our signature pricing lists. Fully customized with international cosmetics.
+        </p>
+      </div>
+
+      <!-- Filter Categories Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 max-w-3xl mx-auto">
+        <button class="service-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-cardBg border border-borderRose text-textMuted active" data-category="all">All Treatments</button>
+        <button class="service-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-cardBg border border-borderRose text-textMuted" data-category="makeups">Bridal & Makeups</button>
+        <button class="service-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-cardBg border border-borderRose text-textMuted" data-category="hair">Hair Styling & Care</button>
+        <button class="service-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-cardBg border border-borderRose text-textMuted" data-category="skin">Skincare & Facials</button>
+        <button class="service-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-cardBg border border-borderRose text-textMuted" data-category="essentials">Salon Essentials</button>
+      </div>
+
+      <!-- Services List (Interactive Cards, responsive grid layout) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Service 1: Bridal Makeup (Makeups) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="makeups">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Signature Luxe</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Premium</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Bridal Makeup</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Complete royal subcontinental bridal glow including skin therapy, hair trial, jewelry setting, and 3D lashes.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 3-4 Hours</span>
+            <button onclick="selectService('bridal_makeup')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2: Party Makeup (Makeups) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="makeups">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Glamour Style</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Popular</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Party Makeup</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Full HD airbrush finish, customized smoky or cut-crease eye styling, facial contours, and ultra-durable setting.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1.5 Hours</span>
+            <button onclick="selectService('party_makeup')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3: Hair Styling (Hair) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="hair">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Haute Coiffure</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Signature</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Signature Hair Styling</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Intricate wedding updos, Hollywood glam waves, delicate pearl pin weaves, or sleek blowouts.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1 Hour</span>
+            <button onclick="selectService('hair_styling')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4: Keratin Treatment (Hair) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="hair">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Therapy Luxe</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Premium</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Keratin Treatment</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Premium keratin molecular therapy to eliminate frizz, restore amino bonds, and deliver silky straightening.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 3 Hours</span>
+            <button onclick="selectService('keratin_treatment')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5: Facials (Skin) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="skin">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Dermal Care</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Advanced</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Intense Hydrating Facial</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Pore refining extractions, vitamin infusions, and hyaluronic acid sheet massage for fresh cell recovery.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1.2 Hours</span>
+            <button onclick="selectService('facials')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6: Gold Facial (Skin) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="skin">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Brightening</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Luxury</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Gold Radiant Facial</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Premium multi-peptide golden mask therapy designed to brighten skin cells, reduce pigmentation, and firm lines.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1.5 Hours</span>
+            <button onclick="selectService('facials')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 7: Skincare Services (Skin) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="skin">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Exfoliating</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Bespoke</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Skincare Glow Therapy</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Advanced herbal micro-scrub exfoliation paired with custom cool-mist pore tightening masks.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1 Hour</span>
+            <button onclick="selectService('skincare_services')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 8: Waxing (Essentials) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="essentials">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Hygiene Safe</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Gentle</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Herbal Soothing Waxing</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Delicate organic honey wax treatment for ultra-smooth skin. Strictly sanitised, private room comfort.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 45 Mins</span>
+            <button onclick="selectService('waxing')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 9: Manicures (Essentials) -->
+        <div class="service-card luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between" data-category="essentials">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-4">
+              <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Relaxation</span>
+              <span class="font-serif font-bold text-accentRose text-lg sm:text-xl">Essential</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-textDark mb-2">Spa Manicure & Pedicure</h3>
+            <p class="text-textMuted text-xs leading-relaxed mb-6">Detoxifying dead sea salt soak, botanical scrub massage, nail trimming, shaping, and premium polish finish.</p>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-borderRose">
+            <span class="text-[11px] text-textMuted font-medium flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> 1.2 Hours</span>
+            <button onclick="selectService('manicure_pedicure')" class="text-xs font-bold text-accentRose hover:text-rose-gold transition-colors uppercase tracking-wider flex items-center gap-1">
+              <span>Book Slot</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Live Custom Quote Banner below services menu -->
+      <div class="luxury-card rounded-2xl p-6 sm:p-8 text-center mt-12 bg-cardBg flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="text-left">
+          <h4 class="font-serif text-lg font-bold text-textDark">Need A Comprehensive Bridal Customization?</h4>
+          <p class="text-xs text-textMuted">Consult with our lead cosmetologist for customizable group party makeups.</p>
+        </div>
+        <a href="https://wa.me/92222720286?text=Hello%20MahRose%20Beauty%20Parlour%2C%20I%20would%20like%20to%20get%20a%20custom%20beauty%20package%20quote." target="_blank" class="rose-gold-gradient hover:opacity-95 text-white text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-full shadow-md">
+          WhatsApp Bridal Inquiries
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Luxury Pricing Packages / Bento Grid -->
+  <section id="packages" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="luxury-badge">Signature Bundles</span>
+      <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium mt-4">Exclusive Beauty Packages</h2>
+      <div class="luxury-divider">
+        <div class="luxury-divider-icon"><i data-lucide="tag" class="w-5 h-5"></i></div>
+      </div>
+      <p class="text-textMuted text-xs sm:text-sm">
+        Curated wellness bundles combining our highly demanded services. Secure maximum value and a complete transformational glow.
+      </p>
+    </div>
+
+    <!-- Bento Grid Styling -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+      
+      <!-- Package 1: The Glow Up Combo -->
+      <div class="luxury-card rounded-3xl p-8 bg-cardBg flex flex-col justify-between border border-borderRose relative">
+        <div class="space-y-6">
+          <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full inline-block">Popular Bundle</span>
+          <h3 class="font-serif text-2xl font-bold text-textDark">The Glow Up Special</h3>
+          <p class="text-xs text-textMuted">Perfect prep for intimate bridal parties and seasonal festive gatherings.</p>
+          
+          <div class="h-px bg-borderRose"></div>
+          
+          <!-- Package Inclusions -->
+          <ul class="space-y-3.5 text-xs text-textDark">
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Flawless Party Makeup (Full HD)</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Signature Hair Blowout or Wave Curls</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Nail Paint & Essential Hand Massage</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Lashes Custom Customization</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-8 border-t border-borderRose">
+          <button onclick="selectService('beauty_packages')" class="w-full bg-accentRose hover:bg-opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase py-3.5 rounded-full shadow-sm transition-all">
+            Book Glow Up Special
+          </button>
+        </div>
+      </div>
+
+      <!-- Package 2: MahRose Signature Bridal (Featured center) -->
+      <div class="luxury-card rounded-3xl p-8 bg-cardBg flex flex-col justify-between border-2 border-accentRose relative shadow-lg scale-105 z-10">
+        <div class="absolute top-0 right-8 transform -translate-y-1/2">
+          <span class="rose-gold-gradient text-white text-[9px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full shadow-md">Most Coveted</span>
+        </div>
+        
+        <div class="space-y-6">
+          <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full inline-block">Luxury Bridal Package</span>
+          <h3 class="font-serif text-2xl font-bold text-textDark">Royal Bridal Radiance</h3>
+          <p class="text-xs text-textMuted">The ultimate elite wedding layout. Impeccable attention to detail from skin prep to bridal dupatta setting.</p>
+          
+          <div class="h-px bg-borderRose"></div>
+          
+          <!-- Package Inclusions -->
+          <ul class="space-y-3.5 text-xs text-textDark">
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span class="font-semibold">Elite Traditional Bridal Makeup (HD Glow)</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Advanced Pre-Wedding Intense Glow Facial</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Intricate Royal Dupatta & Jewelry Drape Setting</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Luxury Silk Lashes & Longwear Wave Coiffure</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Complimentary Bridal Consultation Trial Session</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-8 border-t border-borderRose">
+          <button onclick="selectService('bridal_makeup')" class="w-full rose-gold-gradient hover:opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase py-4 rounded-full shadow-md transition-all">
+            Secure Royal Bridal Slot
+          </button>
+        </div>
+      </div>
+
+      <!-- Package 3: Royal Hair Spa & Keratin -->
+      <div class="luxury-card rounded-3xl p-8 bg-cardBg flex flex-col justify-between border border-borderRose relative">
+        <div class="space-y-6">
+          <span class="bg-secondaryBg text-accentRose text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full inline-block">Silk Hair Care</span>
+          <h3 class="font-serif text-2xl font-bold text-textDark">Royal Hair Restorative</h3>
+          <p class="text-xs text-textMuted">Complete amino acid reconstruction therapy for silky, damage-resistant locks.</p>
+          
+          <div class="h-px bg-borderRose"></div>
+          
+          <!-- Package Inclusions -->
+          <ul class="space-y-3.5 text-xs text-textDark">
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Advanced Keratin Repair Treatment</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Moisturizing Hair Argan Oil Spa Spa Mask</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Split-End Trim & Scalp Relaxation Massage</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="check" class="w-4 h-4 text-accentRose flex-shrink-0"></i>
+              <span>Silk Serum Thermal Protecting Seal</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-8 border-t border-borderRose">
+          <button onclick="selectService('keratin_treatment')" class="w-full bg-accentRose hover:bg-opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase py-3.5 rounded-full shadow-sm transition-all">
+            Book Hair Restorative
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Interactive Review Showcase & Google Rating Details -->
+  <section id="reviews" class="py-16 sm:py-24 bg-secondaryBg border-y border-borderRose">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Summary Grid Header -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center mb-16">
+        
+        <div class="lg:col-span-1 space-y-4 text-center lg:text-left">
+          <span class="luxury-badge">Client Testimonials</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium">Loved By Hyderabad's Discerning Women</h2>
+          <p class="text-textMuted text-sm">We take deep pride in delivering a flawless, luxurious experience every single visit.</p>
+        </div>
+
+        <!-- Dynamic Overall Stats Panel -->
+        <div class="lg:col-span-2 bg-cardBg border border-borderRose rounded-3xl p-8 flex flex-col md:flex-row items-center justify-around gap-8">
+          
+          <div class="text-center">
+            <span id="average-rating-badge" class="font-serif text-5xl sm:text-6xl font-bold text-accentRose block">3.5</span>
+            <div id="average-rating-stars" class="flex items-center justify-center gap-1 text-yellow-400 mt-2">
+              <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-yellow-400"></i>
+              <i data-lucide="star-half" class="w-5 h-5 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-5 h-5 text-gray-200"></i>
+            </div>
+            <span class="text-xs text-textMuted block mt-1">Average Google Rating</span>
+          </div>
+
+          <div class="h-px md:h-16 w-full md:w-px bg-borderRose"></div>
+
+          <!-- Rating break bar -->
+          <div class="space-y-2 w-full max-w-xs text-xs text-textDark">
+            <div class="flex items-center gap-3">
+              <span class="w-10">5 Star</span>
+              <div class="flex-1 h-2 bg-primaryBg rounded-full overflow-hidden">
+                <div class="h-full bg-accentRose" style="width: 70%"></div>
+              </div>
+              <span class="w-8 text-right font-medium">128</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">4 Star</span>
+              <div class="flex-1 h-2 bg-primaryBg rounded-full overflow-hidden">
+                <div class="h-full bg-accentRose" style="width: 20%"></div>
+              </div>
+              <span class="w-8 text-right font-medium">36</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">3 Star</span>
+              <div class="flex-1 h-2 bg-primaryBg rounded-full overflow-hidden">
+                <div class="h-full bg-accentRose" style="width: 10%"></div>
+              </div>
+              <span class="w-8 text-right font-medium">18</span>
+            </div>
+          </div>
+
+          <div class="h-px md:h-16 w-full md:w-px bg-borderRose"></div>
+
+          <div class="text-center">
+            <span id="stats-review-count" class="font-serif text-4xl sm:text-5xl font-bold text-textDark block">182</span>
+            <span class="text-xs text-textMuted">Verified Reviews</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-accentRose block mt-2">100% Client Trust</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Live Reviews Feed Container -->
+      <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Review 1 -->
+        <div class="luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 mb-4">
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+            </div>
+            <p class="text-textDark italic mb-6">
+              "MahRose is hands down the best ladies bridal studio in Saddar! The makeup artist listened exactly to my preferences for my Valima makeup. The glow was outstanding, and my jewelry was set so securely!"
+            </p>
+          </div>
+          <div class="flex items-center gap-4 pt-4 border-t border-borderRose">
+            <div class="w-10 h-10 rounded-full rose-gold-gradient text-white flex items-center justify-center font-bold text-sm">
+              SA
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-textDark">Sana Alvi</h4>
+              <p class="text-xs text-accentRose font-medium">Bridal Makeup client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 mb-4">
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-gray-200"></i>
+            </div>
+            <p class="text-textDark italic mb-6">
+              "I got my Keratin treatment here last week. My hair is so silky and soft. The staff was incredibly welcoming, kept offering tea, and maintained perfect privacy throughout. Extremely satisfied!"
+            </p>
+          </div>
+          <div class="flex items-center gap-4 pt-4 border-t border-borderRose">
+            <div class="w-10 h-10 rounded-full rose-gold-gradient text-white flex items-center justify-center font-bold text-sm">
+              FK
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-textDark">Fiza Khan</h4>
+              <p class="text-xs text-accentRose font-medium">Keratin Treatment client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="luxury-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 mb-4">
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+              <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+            </div>
+            <p class="text-textDark italic mb-6">
+              "Their Organic Gold Facial is exceptional. My skin was radiant immediately and has stayed glowing for days. I love their clean ladies-only setup, highly hygienic and trustworthy!"
+            </p>
+          </div>
+          <div class="flex items-center gap-4 pt-4 border-t border-borderRose">
+            <div class="w-10 h-10 rounded-full rose-gold-gradient text-white flex items-center justify-center font-bold text-sm">
+              NR
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-textDark">Nadia Raza</h4>
+              <p class="text-xs text-accentRose font-medium">Skincare & Facial client</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Write a Review Form block (Dynamic State updates!) -->
+      <div class="mt-16 bg-cardBg border border-borderRose rounded-3xl p-6 sm:p-10 max-w-3xl mx-auto">
+        <div class="text-center mb-8">
+          <h3 class="font-serif text-2xl font-bold text-textDark">Share Your Experience</h3>
+          <p class="text-xs text-textMuted mt-1">Your valuable feedback is instantly compiled into our ratings database.</p>
+        </div>
+
+        <form id="salon-review-form" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="review-name" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Your Name</label>
+              <input type="text" id="review-name" required placeholder="Sana Malik" class="w-full px-4 py-3 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+            </div>
+            <div>
+              <label for="review-service" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Treatment Received</label>
+              <select id="review-service" class="w-full px-4 py-3 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+                <option value="Bridal Makeup">Bridal Makeup</option>
+                <option value="Party Makeup">Party Makeup</option>
+                <option value="Hair Care">Hair Care & Styling</option>
+                <option value="Keratin Treatment">Keratin Treatment</option>
+                <option value="Skincare Facial">Skincare Facial</option>
+                <option value="Salon Package">Exclusive Package</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Dynamic Interactive Stars Selection -->
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Your Rating</span>
+            <div id="rating-stars-select" class="flex items-center gap-2 text-yellow-400">
+              <i data-lucide="star" data-value="1" class="w-7 h-7 cursor-pointer transition-transform hover:scale-110 fill-yellow-400"></i>
+              <i data-lucide="star" data-value="2" class="w-7 h-7 cursor-pointer transition-transform hover:scale-110 fill-yellow-400"></i>
+              <i data-lucide="star" data-value="3" class="w-7 h-7 cursor-pointer transition-transform hover:scale-110 fill-yellow-400"></i>
+              <i data-lucide="star" data-value="4" class="w-7 h-7 cursor-pointer transition-transform hover:scale-110 fill-yellow-400"></i>
+              <i data-lucide="star" data-value="5" class="w-7 h-7 cursor-pointer transition-transform hover:scale-110 fill-yellow-400"></i>
+            </div>
+          </div>
+
+          <div>
+            <label for="review-text" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Review Comment</label>
+            <textarea id="review-text" rows="3" required placeholder="How did you enjoy our luxury services and ladies studio?" class="w-full px-4 py-3 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose resize-none"></textarea>
+          </div>
+
+          <div class="text-center">
+            <button type="submit" class="rose-gold-gradient hover:opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase px-8 py-3.5 rounded-full shadow-md">
+              Submit Salon Review
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Salon Appointment Booking Tool (Conversion Focused) -->
+  <section id="booking" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div id="booking-section" class="text-center max-w-2xl mx-auto mb-12">
+      <span class="luxury-badge">Instant Booking</span>
+      <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium mt-4">Secure Your Beauty Session</h2>
+      <div class="luxury-divider">
+        <div class="luxury-divider-icon"><i data-lucide="calendar-days" class="w-5 h-5"></i></div>
+      </div>
+      <p class="text-textMuted text-xs sm:text-sm">
+        Select your desired treatments, choose a flexible slot, and confirm instantly. Your booking automatically generates a prioritized WhatsApp dispatch.
+      </p>
+    </div>
+
+    <!-- Multi-Step Interactive Wizard Card -->
+    <div class="luxury-card rounded-3xl bg-cardBg p-6 sm:p-10 shadow-lg relative border border-borderRose">
+      
+      <!-- Steps Navigation Progress Header -->
+      <div class="flex items-center justify-around mb-10 max-w-lg mx-auto border-b border-borderRose/50 pb-6">
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="step-dot active text-xs" data-step="1">1</div>
+          <span class="text-[9px] font-semibold uppercase tracking-wider text-textMuted">Service</span>
+        </div>
+        <div class="h-px bg-borderRose flex-1 mx-4 -mt-5"></div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="step-dot text-xs" data-step="2">2</div>
+          <span class="text-[9px] font-semibold uppercase tracking-wider text-textMuted">Schedule</span>
+        </div>
+        <div class="h-px bg-borderRose flex-1 mx-4 -mt-5"></div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="step-dot text-xs" data-step="3">3</div>
+          <span class="text-[9px] font-semibold uppercase tracking-wider text-textMuted">Contact</span>
+        </div>
+        <div class="h-px bg-borderRose flex-1 mx-4 -mt-5"></div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="step-dot text-xs" data-step="4">4</div>
+          <span class="text-[9px] font-semibold uppercase tracking-wider text-textMuted">Confirm</span>
+        </div>
+      </div>
+
+      <!-- Booking Wizard Form -->
+      <form id="appointment-wizard-form" class="space-y-8">
+        
+        <!-- STEP 1: Select Service -->
+        <div class="step-panel space-y-6" data-step="1">
+          <h3 class="font-serif text-xl font-bold text-textDark text-center mb-4">Choose Your Premium Service</h3>
+          <div class="max-w-md mx-auto">
+            <label for="booking-service" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Select Treatment</label>
+            <select id="booking-service" required class="w-full px-4 py-3.5 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+              <option value="" disabled selected>-- Choose a treatment --</option>
+              <option value="bridal_makeup">Signature Bridal Makeup</option>
+              <option value="party_makeup">Exquisite Party Makeup</option>
+              <option value="hair_styling">Signature Hair Styling</option>
+              <option value="keratin_treatment">Keratin bonds treatment</option>
+              <option value="facials">Hydrating / Gold Facial</option>
+              <option value="skincare_services">Skincare Glow Therapy</option>
+              <option value="waxing">Organic Herbal Waxing</option>
+              <option value="manicure_pedicure">Spa Manicure & Pedicure</option>
+              <option value="beauty_packages">Exclusive Beauty Package</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- STEP 2: Choose Schedule -->
+        <div class="step-panel hidden space-y-6" data-step="2">
+          <h3 class="font-serif text-xl font-bold text-textDark text-center mb-4">Select Date & Preferred Time</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-xl mx-auto">
+            <div>
+              <label for="booking-date" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Booking Date</label>
+              <input type="date" id="booking-date" required class="w-full px-4 py-3.5 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+            </div>
+            <div>
+              <label for="booking-time" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Preferred Time Slot</label>
+              <select id="booking-time" required class="w-full px-4 py-3.5 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+                <option value="" disabled selected>-- Select a slot --</option>
+                <option value="11am">11:00 AM - 12:30 PM (Morning Slot)</option>
+                <option value="1pm">01:00 PM - 02:30 PM (Early Afternoon)</option>
+                <option value="3pm">03:00 PM - 04:30 PM (Mid Afternoon)</option>
+                <option value="5pm">05:00 PM - 06:30 PM (Late Afternoon)</option>
+                <option value="7pm">07:00 PM - 08:30 PM (Evening Salon Slot)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Contact Details -->
+        <div class="step-panel hidden space-y-6" data-step="3">
+          <h3 class="font-serif text-xl font-bold text-textDark text-center mb-4">Provide Contact Information</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-xl mx-auto">
+            <div>
+              <label for="booking-name" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Full Name</label>
+              <input type="text" id="booking-name" required placeholder="Sana Khan" class="w-full px-4 py-3.5 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+            </div>
+            <div>
+              <label for="booking-phone" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Contact Phone (WhatsApp)</label>
+              <input type="tel" id="booking-phone" required placeholder="+92 300 1234567" class="w-full px-4 py-3.5 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose">
+            </div>
+          </div>
+          <div class="max-w-xl mx-auto pt-2">
+            <label for="booking-notes" class="block text-xs font-semibold uppercase tracking-wider text-textDark mb-2">Additional Instructions (Optional)</label>
+            <textarea id="booking-notes" rows="2" placeholder="Let us know about dress color, hair length, or specific allergies." class="w-full px-4 py-3 rounded-xl border border-borderRose bg-primaryBg text-sm focus:outline-none focus:border-accentRose resize-none"></textarea>
+          </div>
+        </div>
+
+        <!-- STEP 4: Confirmation Summary -->
+        <div class="step-panel hidden space-y-6" data-step="4">
+          <h3 class="font-serif text-xl font-bold text-textDark text-center mb-4">Review Booking Details</h3>
+          
+          <div class="bg-primaryBg rounded-2xl p-6 border border-borderRose/55 max-w-md mx-auto space-y-4">
+            <div class="flex justify-between items-center text-xs pb-3 border-b border-borderRose/30">
+              <span class="text-textMuted uppercase font-semibold">Service:</span>
+              <span id="summary-service" class="font-bold text-textDark text-right">Signature Bridal Makeup</span>
+            </div>
+            <div class="flex justify-between items-center text-xs pb-3 border-b border-borderRose/30">
+              <span class="text-textMuted uppercase font-semibold">Schedule:</span>
+              <span id="summary-datetime" class="font-bold text-textDark text-right">2026-06-25 at 3:00 PM</span>
+            </div>
+            <div class="flex justify-between items-center text-xs pb-3 border-b border-borderRose/30">
+              <span class="text-textMuted uppercase font-semibold">Client Name:</span>
+              <span id="summary-name" class="font-bold text-textDark text-right">Sana Khan</span>
+            </div>
+            <div class="flex justify-between items-center text-xs">
+              <span class="text-textMuted uppercase font-semibold">Phone:</span>
+              <span id="summary-phone" class="font-bold text-textDark text-right">+92 300 1234567</span>
+            </div>
+          </div>
+          
+          <p class="text-center text-[11px] text-textMuted max-w-sm mx-auto leading-relaxed">
+            By clicking below, a WhatsApp message is pre-compiled for your direct confirmation.
+          </p>
+        </div>
+
+        <!-- Wizard Navigation Controls -->
+        <div class="flex items-center justify-between border-t border-borderRose/50 pt-6 mt-8">
+          <button type="button" id="btn-prev-step" class="invisible inline-flex items-center gap-2 text-xs font-semibold text-textMuted hover:text-accentRose transition-colors uppercase tracking-wider py-2">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i> Back
+          </button>
+          
+          <button type="button" id="btn-next-step" class="bg-accentRose hover:bg-opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase px-8 py-3.5 rounded-full shadow-md flex items-center gap-2">
+            Continue <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+
+          <button type="submit" id="btn-submit-booking" class="hidden rose-gold-gradient hover:opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase px-8 py-3.5 rounded-full shadow-md flex items-center gap-2">
+            <i data-lucide="send" class="w-4 h-4"></i> Confirm & Send on WhatsApp
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FAQ Section (Accordion Layout) -->
+  <section class="py-16 sm:py-24 bg-secondaryBg border-y border-borderRose">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-16">
+        <span class="luxury-badge">Frequently Asked</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium mt-4">Common Salon Questions</h2>
+        <div class="luxury-divider">
+          <div class="luxury-divider-icon"><i data-lucide="help-circle" class="w-5 h-5"></i></div>
+        </div>
+      </div>
+
+      <!-- FAQ Items Accordion list -->
+      <div class="space-y-4">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-cardBg border border-borderRose rounded-2xl overflow-hidden transition-all duration-300">
+          <div class="faq-header flex items-center justify-between p-6">
+            <h3 class="font-serif text-base sm:text-lg font-bold text-textDark">Is this salon strictly ladies-only?</h3>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-accentRose"></i>
+          </div>
+          <div class="faq-content px-6 text-xs sm:text-sm text-textMuted">
+            Yes, absolutely. MahRose Beauty Parlour is a 100% ladies-only studio, staffed entirely by expert female stylists and therapists. We guarantee absolute privacy and comfort for all our clients.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-cardBg border border-borderRose rounded-2xl overflow-hidden transition-all duration-300">
+          <div class="faq-header flex items-center justify-between p-6">
+            <h3 class="font-serif text-base sm:text-lg font-bold text-textDark">How far in advance should I book my bridal slot?</h3>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-accentRose"></i>
+          </div>
+          <div class="faq-content px-6 text-xs sm:text-sm text-textMuted">
+            To ensure the absolute focus of our lead makeup artist, we recommend booking your bridal slot at least 4 to 8 weeks in advance, especially during peak subcontinental wedding seasons (November to March).
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-cardBg border border-borderRose rounded-2xl overflow-hidden transition-all duration-300">
+          <div class="faq-header flex items-center justify-between p-6">
+            <h3 class="font-serif text-base sm:text-lg font-bold text-textDark">Are the cosmetics used completely genuine?</h3>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-accentRose"></i>
+          </div>
+          <div class="faq-content px-6 text-xs sm:text-sm text-textMuted">
+            Without compromise. We exclusively procure and utilize 100% authentic international makeup and skincare ranges from authorized distributors (Huda Beauty, Anastasia Beverly Hills, MAC, Dermalogica). Your skin safety is our absolute commitment.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-cardBg border border-borderRose rounded-2xl overflow-hidden transition-all duration-300">
+          <div class="faq-header flex items-center justify-between p-6">
+            <h3 class="font-serif text-base sm:text-lg font-bold text-textDark">Do you provide home bridal makeup services?</h3>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-accentRose"></i>
+          </div>
+          <div class="faq-content px-6 text-xs sm:text-sm text-textMuted">
+            Generally, we strongly recommend bridal makeup be performed in-studio at our Saddar sanctuary where we have customized high-definition studio lighting, secure jewel mounting tools, and optimal mirror alignments. However, custom home dispatch packages within Cantonment can be arranged via WhatsApp consultations.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Rich Location, Timings, & Map Direction Card (Typography-Based) -->
+  <section id="location" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row gap-12 items-stretch">
+      
+      <!-- Left Column: Contact info & hours -->
+      <div class="flex-1 space-y-8 flex flex-col justify-between">
+        <div class="space-y-6">
+          <span class="luxury-badge">Directions</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-textDark font-medium">Find Our Saddar Sanctuary</h2>
+          <p class="text-textMuted text-sm leading-relaxed">
+            Ideally nestled in the central commercial district of Saddar Cantonment, Hyderabad, near Cantonment Hospital, making it extremely convenient and safe to access for ladies across the city.
+          </p>
+          
+          <div class="space-y-4 pt-4 text-xs sm:text-sm text-textDark">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-secondaryBg border border-borderRose flex items-center justify-center text-accentRose flex-shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-base">Our Address</h4>
+                <p class="text-textMuted mt-1 leading-relaxed">House 519/7 Saddar Near Cantonment Hospital, Cantonment, Hyderabad, Sindh, Pakistan</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-secondaryBg border border-borderRose flex items-center justify-center text-accentRose flex-shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-base">Salon Timings</h4>
+                <p class="text-textMuted mt-1">Monday - Sunday (Open 7 Days)</p>
+                <p class="text-accentRose font-semibold text-xs mt-0.5">11:00 AM - 09:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-secondaryBg border border-borderRose flex items-center justify-center text-accentRose flex-shrink-0">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-base">Contact Inquiry</h4>
+                <p class="text-textMuted mt-1">Landline: <a href="tel:+92222720286" class="hover:text-accentRose transition-colors">+92 222 720286</a></p>
+                <p class="text-textMuted">WhatsApp: <a href="https://wa.me/92222720286" class="hover:text-accentRose transition-colors">+92 222 720286</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-borderRose/50">
+          <a href="https://maps.google.com/?q=House+519/7+Saddar+Cantonment+Hospital+Hyderabad+Pakistan" target="_blank" class="inline-flex items-center gap-2 bg-accentRose hover:bg-opacity-95 text-white font-sans text-xs font-bold tracking-wider uppercase px-6 py-4 rounded-full shadow-md">
+            <i data-lucide="navigation" class="w-4 h-4"></i> Get Navigation Map Directions
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Visual Maps Landmark Guide (Typography-Based Premium Panel) -->
+      <div class="flex-1 min-h-[350px] relative">
+        <div class="luxury-card rounded-3xl p-8 sm:p-10 bg-cardBg border border-borderRose h-full flex flex-col justify-between relative overflow-hidden">
+          
+          <div class="absolute inset-4 border border-dashed border-borderRose/50 rounded-2xl pointer-events-none"></div>
+
+          <div class="space-y-4">
+            <span class="text-[10px] tracking-widest font-bold uppercase text-accentRose block">Local Landmark Guide</span>
+            <h3 class="font-serif text-2xl font-bold text-textDark">Cantonment Landmark Directions</h3>
+            <div class="h-px bg-borderRose/50"></div>
+          </div>
+
+          <div class="space-y-5 my-8 text-xs text-textDark">
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-secondaryBg flex items-center justify-center text-accentRose font-bold">1</div>
+              <p class="text-textMuted"><span class="font-semibold text-textDark">From Cantonment Hospital:</span> Walk/drive south on the main clinic lane for exactly 150 meters.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-secondaryBg flex items-center justify-center text-accentRose font-bold">2</div>
+              <p class="text-textMuted"><span class="font-semibold text-textDark">Opposite Saddar Market:</span> We are positioned next to the prominent Cantt residential gate.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-secondaryBg flex items-center justify-center text-accentRose font-bold">3</div>
+              <p class="text-textMuted"><span class="font-semibold text-textDark">Signboard Emblem:</span> Look for our beautiful double-framed gold initials board: <span class="text-accentRose font-semibold">MahRose Beauty Parlour</span>.</p>
+            </div>
+          </div>
+
+          <div class="bg-primaryBg rounded-2xl p-4 border border-borderRose flex items-center justify-between text-xs font-semibold text-textMuted">
+            <span>Ladies Exclusive Entry Only</span>
+            <i data-lucide="shield" class="w-5 h-5 text-accentRose"></i>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Luxury Footer -->
+  <footer class="bg-cardBg border-t border-borderRose pt-16 pb-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      
+      <!-- Footer Brand -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full border border-accentRose flex items-center justify-center rose-gold-gradient">
+            <span class="font-serif font-bold text-white text-base">MR</span>
+          </div>
+          <div>
+            <span class="font-serif font-bold text-lg text-textDark block">MahRose</span>
+            <span class="text-[9px] tracking-widest text-accentRose uppercase block leading-none font-semibold">Bridal Studio</span>
+          </div>
+        </div>
+        <p class="text-xs text-textMuted leading-relaxed">
+          Hyderabad's finest sanctuary for premium bridal artistry and holistic skin treatments. Redefining ladies-only hospitality in Saddar for decades.
+        </p>
+      </div>
+
+      <!-- Quick Menus -->
+      <div class="space-y-4">
+        <h4 class="font-serif font-bold text-base text-textDark">Salon Menu</h4>
+        <ul class="space-y-2.5 text-xs text-textMuted">
+          <li><a href="#services" class="hover:text-accentRose transition-colors">Bridal Makeup</a></li>
+          <li><a href="#services" class="hover:text-accentRose transition-colors">Party Makeups</a></li>
+          <li><a href="#services" class="hover:text-accentRose transition-colors">Keratin Bond Repair</a></li>
+          <li><a href="#services" class="hover:text-accentRose transition-colors">Gold Brightening Facial</a></li>
+          <li><a href="#services" class="hover:text-accentRose transition-colors">Pedicures & Nail Care</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="space-y-4">
+        <h4 class="font-serif font-bold text-base text-textDark">Useful Links</h4>
+        <ul class="space-y-2.5 text-xs text-textMuted">
+          <li><a href="#about" class="hover:text-accentRose transition-colors">Our Safe Sanctuary</a></li>
+          <li><a href="#bridal" class="hover:text-accentRose transition-colors">Bridal Philosophy</a></li>
+          <li><a href="#packages" class="hover:text-accentRose transition-colors">Treatment Bundles</a></li>
+          <li><a href="#reviews" class="hover:text-accentRose transition-colors">Verified Reviews</a></li>
+          <li><a href="#booking" class="hover:text-accentRose transition-colors">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <!-- Cantonment Hours -->
+      <div class="space-y-4">
+        <h4 class="font-serif font-bold text-base text-textDark">Salon Timings</h4>
+        <div class="space-y-2 text-xs text-textMuted">
+          <p>Monday - Sunday (7 Days Open)</p>
+          <p class="text-accentRose font-bold font-sans text-sm">11:00 AM - 09:00 PM</p>
+          <div class="h-px bg-borderRose/50 my-2"></div>
+          <p class="text-[10px] uppercase tracking-wider font-semibold text-textDark flex items-center gap-1.5">
+            <i data-lucide="shield" class="w-4 h-4 text-accentRose"></i> Protected Ladies Seclusion
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Foot note with zero attribution and clean text -->
+    <div class="max-w-7xl mx-auto pt-8 border-t border-borderRose/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-textMuted">
+      <p>&copy; 2026 MahRose Beauty Parlour. All rights reserved. ladies-only salon Saddar Hyderabad.</p>
+      <p class="tracking-wide uppercase font-semibold">Near Cantonment Hospital, Saddar</p>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets (WhatsApp widget + Toast Notice) -->
+  <a href="https://wa.me/92222720286?text=Hello%20MahRose%20Beauty%20Parlour%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="floating-whatsapp" aria-label="Book on WhatsApp">
+    <svg viewBox="0 0 24 24" class="w-7 h-7 fill-white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.455 5.703 1.458h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <div id="toast-notification" class="toast-notification">
+    <i data-lucide="bell" class="w-5 h-5 text-accentRose"></i>
+    <span id="toast-message" class="text-xs font-semibold">Notification message</span>
+  </div>
+
+</body>
+</html>
